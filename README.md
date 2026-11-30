@@ -42,10 +42,4 @@ Together, these mechanisms improve system responsiveness, availability, and user
 
 - [Node.js — Timers Documentation](https://nodejs.org/api/timers.html)
 - [AWS Well-Architected Framework — Graceful Degradation](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel05-bp01.html)
-- [MDN — Promise.race()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/race)# When the Model Is Down: Timeout and Fallback
-
-
-
-- [Node.js — Timers Documentation](https://nodejs.org/api/timers.html)
-- [AWS Well-Architected Framework — Graceful Degradation](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel05-bp01.html)
 - [MDN — Promise.race()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/race)
